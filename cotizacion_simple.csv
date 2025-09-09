@@ -1,0 +1,21 @@
+Product_ID,Product_Name,Requested_Qty,Unit_Price_COP,VAT_Rate,Line_Subtotal,Line_VAT,Line_Total,Supplier_Name,City
+P006,antibiótico 250 mg (100 cápsulas),118,2866.0,0.0,338188.0,0.0,338188.0,InnovaPharma,Barranquilla
+P014,antiinflamatorio 1000 mg (10 cápsulas),31,2753.0,0.0,85343.0,0.0,85343.0,Laboratorios Vida Plena,Bucaramanga
+P015,antihistamínico ampollas 1g (50 uds),94,2562.0,0.05,240828.0,12041.400000000001,252869.4,Clinimed Equipos,Neiva
+P027,gastro 250 mg (100 cápsulas),16,2544.0,0.0,40704.0,0.0,40704.0,PharmaGlobal,Medellín
+P050,gastro 400 mg (30 cápsulas),17,1817.0,0.05,30889.0,1544.45,32433.45,Clinimed Equipos,Barranquilla
+P051,antidiabético 400 mg (30 cápsulas),100,3652.0,0.0,365200.0,0.0,365200.0,TecnoSalud,Armenia
+P066,jeringas 5 ml (caja x100),26,29819.0,0.05,775294.0,38764.700000000004,814058.7,BioGen Farma,Montería
+P075,batas desechables (paq x50),34,28241.0,0.19,960194.0,182436.86000000002,1142630.86,PharmaSolutions,Cali
+P078,guantes nitrilo (caja x100),6,33947.0,0.0,203682.0,0.0,203682.0,Medicamentos del Norte,Popayán
+P081,guantes nitrilo (caja x100),106,35054.0,0.19,3715724.0,705987.56,4421711.5600000005,QuimicaMed Ltda.,Armenia
+P086,solución salina 0.9% 500 ml (caja x24),67,13461.0,0.05,901887.0,45094.350000000006,946981.35,QuimicaMed Ltda.,Ibagué
+P087,guantes nitrilo (caja x100),69,25280.0,0.05,1744320.0,87216.0,1831536.0,Salud Total S.A.,Barranquilla
+P094,tapabocas quirúrgicos (caja x50),78,37750.0,0.05,2944500.0,147225.0,3091725.0,Distribuciones FarmaSalud,Bogotá
+P099,batas desechables (paq x50),73,33957.0,0.0,2478861.0,0.0,2478861.0,Laboratorios Vital,Bogotá
+P103,bomba de infusión,106,1583134.0,0.19,167812204.0,31884318.76,199696522.76,BioSalud Global,Cúcuta
+P112,monitor signos vitales,18,3728561.0,0.19,67114098.0,12751678.620000001,79865776.62,Laboratorios Vida Plena,Sincelejo
+P115,electrocardiógrafo 12 derivaciones,93,1806483.0,0.19,168002919.0,31920554.61,199923473.61,Laboratorios Vida Plena,Valledupar
+P120,electrocardiógrafo 12 derivaciones,101,10058990.0,0.19,1015957990.0,193032018.1,1208990008.1,QuimicaMed Ltda.,Popayán
+P121,autoclave 23l,11,8295730.0,0.19,91253030.0,17338075.7,108591105.7,Laboratorios del Sur,Armenia
+P125,tensiómetro digital,35,3372677.0,0.19,118043695.0,22428302.05,140471997.05,Salud Total S.A.,Pereira

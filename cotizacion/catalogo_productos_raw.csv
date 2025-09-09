@@ -1,0 +1,136 @@
+Product_ID,Product_Name,Category,Subcategory,Specification,Brand,Pack_Unit,Pack_Size,Unit_Price_COP,Currency,Supplier_ID,Supplier_Name,City,Stock,MOQ,Lead_Time_Days,Cold_Chain,Expiry_Date,VAT_Rate,Warranty_Months
+P001,Antiinflamatorio ampollas 1g (10 uds),MEDICAMENTO, Antiinflamatorio ,400 mg; ampollas 1g; 10 uds,Genfar,unidad,10,5.189, cop,S319,NaturalFarma,Medellín,88,20,7,No,2027-08-28,0.05,
+P002,Antidiabético jarabe 120 ml (30 uds),Medicamento,Antidiabético,250 mg; jarabe 120 ml; 30 uds,Genfar,pack,30,2339, cop,S677,BioSalud Global,Medellín,633,5,8,,2026-12-28,0.05,
+P003,Antibiótico ampollas 1g (30 uds),medicamento,antibiótico,1000 mg; ampollas 1g; 30 uds,,caja,30,3602,COP ,S784,Laboratorios Vida Plena,Cali,782,10,6,N,2027-09-26,0.05,
+P004,Antiinflamatorio ampollas 1g (50 uds),Medicamento,Antiinflamatorio,250 mg; ampollas 1g; 50 uds,MK, caja ,50,1759,cop,S856,Medicamentos del Norte,Pereira,407,20,8,No,2027-03-28,0.05,
+P005,Gastro 1000 mg (50 cápsulas), MEDICAMENTO , gastro ,1000 mg; cápsulas; 50 uds,Siegfried, caja ,50,833, cop,S679,FarmaExpress,Manizales,128,1,8,,2027-03-25,0.05,
+P006,Antibiótico 250 mg (100 cápsulas),Medicamento,Antibiótico,250 mg; cápsulas; 100 uds,MK,caja,100,2866, cop,S225,InnovaPharma,Barranquilla,499,20,8,False,2026-07-07,0.0,
+P007,Antihistamínico jarabe 120 ml (50 uds),MEDICAMENTO,Antihistamínico,250 mg; jarabe 120 ml; 50 uds,MK,PACK,50,3713, cop,S437,NaturalFarma,Pereira,627,5,4,True,,0.0,
+P008,Antiinflamatorio 250 mg (10 cápsulas),medicamento,Antiinflamatorio,250 mg; cápsulas; 10 uds,MK,caja,10,4650, cop ,S724,FarmaExpress,Bogotá,490,10,2,No,,0.0,
+P009,Analgésico ampollas 1g (30 uds),Medicamento,ANALGÉSICO,1000 mg; ampollas 1g; 30 uds,La Santé,UNIDAD,30,4685,cop,S661,TecnoSalud,Cartagena,21,1,2,,,0.0,
+P010,Antiinflamatorio ampollas 1g (30 uds),Medicamento,antiinflamatorio,850 mg; ampollas 1g; 30 uds,La Santé,CAJA,30,2043,COP,S723,Salud Total S.A.,Bogotá,794,5,3,si,2026-06-13,0.0,
+P011,Antibiótico jarabe 120 ml (30 uds),Medicamento, ANTIBIÓTICO ,850 mg; jarabe 120 ml; 30 uds,Genérico,caja,30,3070,  cop ,S353,NaturalFarma,Sincelejo,265,5,8,si,2027-03-18,0.05,
+P012,Gastro 400 mg (100 tabletas),Medicamento,Gastro,400 mg; tabletas; 100 uds,Tecnoquímicas,unidad,100,2133, COP ,S627,PharmaGlobal,Neiva,347,20,4,N,2027-02-19,0.0,
+P013,Antiinflamatorio 250 mg (50 cápsulas),medicamento, Antiinflamatorio ,250 mg; cápsulas; 50 uds,,caja,50,1861,Cop,S649,Medicamentos del Norte,Sincelejo,584,20,6,No,2028-01-15,0.0,
+P014,Antiinflamatorio 1000 mg (10 cápsulas),Medicamento,antiinflamatorio,1000 mg; cápsulas; 10 uds,La Santé,caja,10,2753,cop,S285,Laboratorios Vida Plena,Bucaramanga,319,10,9,no,2027-07-07,0.0,
+P015,Antihistamínico ampollas 1g (50 uds),medicamento,Antihistamínico,850 mg; ampollas 1g; 50 uds,Genérico,UNIDAD,50,2562,COP,S243,Clinimed Equipos,Neiva,355,1,3,Sí,2026-10-29,0.05,
+P016,Antiinflamatorio jarabe 120 ml (30 uds),medicamento,antiinflamatorio,1000 mg; jarabe 120 ml; 30 uds,Genfar,UNIDAD,30,3335,cop,S490,Sanus Pharma,Cali,486,10,9,no,2026-02-15,0.0,
+P017,Antidiabético jarabe 120 ml (100 uds),medicamento,Antidiabético,850 mg; jarabe 120 ml; 100 uds,MK,unidad,100,3127,COP,S742,NaturalFarma,Pasto,751,5,9,,2026-02-26,0.0,
+P018,Antibiótico 1000 mg (10 tabletas),Medicamento,antibiótico,1000 mg; tabletas; 10 uds,Genérico,caja,10,4681,cop,S846,PharmaSolutions,Bucaramanga,236,20,8,True,2028-01-11,0.05,
+P019,Antihistamínico 250 mg (100 cápsulas),Medicamento, antihistamínico ,250 mg; cápsulas; 100 uds,Siegfried,caja,100,5031,COP ,S662,FarmaPlus Distribuciones,Bucaramanga,319,1,8,Sí,2026-04-29,0.05,
+P020,Antibiótico 500 mg (100 cápsulas),MEDICAMENTO,ANTIBIÓTICO,500 mg; cápsulas; 100 uds,Tecnoquímicas,caja,100,4.028,COP,S561,TechHealth SAS,Neiva,309,5,7,N,2026-06-13,0.05,
+P021,Antiinflamatorio jarabe 120 ml (10 uds),Medicamento,Antiinflamatorio,850 mg; jarabe 120 ml; 10 uds,Siegfried,pack,10,1.633,Cop,S355,Medicamentos del Norte,Santa Marta,446,10,4,N,,0.05,
+P022,Antiinflamatorio 850 mg (30 tabletas),medicamento,Antiinflamatorio,850 mg; tabletas; 30 uds,MK,caja,30,4668, cop ,S856,Laboratorios Vital,Santa Marta,415,5,5,False,2027-03-20,0.0,
+P023,Antiinflamatorio 1000 mg (50 tabletas),Medicamento,Antiinflamatorio,1000 mg; tabletas; 50 uds,MK,unidad,50,3817, cop,S867,Farmacéutica Andina S.A.,Pasto,392,20,9,no,2027-01-22,0.0,
+P024,Antiinflamatorio 250 mg (10 cápsulas),Medicamento,Antiinflamatorio,250 mg; cápsulas; 10 uds,Tecnoquímicas,UNIDAD,10,4677,COP ,S500,BioSalud Global,Sincelejo,479,20,4,No,2026-07-15,0.0,
+P025,Analgésico ampollas 1g (10 uds),Medicamento,analgésico,500 mg; ampollas 1g; 10 uds,Genfar,unidad,10,1376, COP,S367,Distribuciones FarmaSalud,Pereira,615,1,1,,2027-05-27,0.05,
+P026,Gastro jarabe 120 ml (30 uds),MEDICAMENTO,gastro,250 mg; jarabe 120 ml; 30 uds,Genérico,caja,30,4276,cop,S812,Laboratorios Vida Plena,Manizales,735,20,6,True,2026-12-06,0.0,
+P027,Gastro 250 mg (100 cápsulas), Medicamento , Gastro ,250 mg; cápsulas; 100 uds,Genfar,unidad,100,2.544,  cop ,S153,PharmaGlobal,Medellín,188,20,8,N,,0.0,
+P028,Antiinflamatorio jarabe 120 ml (100 uds),MEDICAMENTO, antiinflamatorio ,250 mg; jarabe 120 ml; 100 uds,Genfar,CAJA,100,2499,Cop,S150,BioSalud Global,Armenia,200,10,9,False,2027-02-17,0.05,
+P029,Antiinflamatorio 500 mg (50 tabletas),Medicamento,Antiinflamatorio,500 mg; tabletas; 50 uds,Genérico,UNIDAD,50,3392,Cop,S924,FarmaExpress,Cali,24,5,2,False,,0.05,
+P030,Antiinflamatorio ampollas 1g (50 uds),Medicamento,antiinflamatorio,500 mg; ampollas 1g; 50 uds,,unidad,50,1447,COP ,S517,PharmaSolutions,Cali,665,1,8,,2026-07-24,0.05,
+P031,Antihistamínico 1000 mg (50 tabletas),Medicamento,antihistamínico,1000 mg; tabletas; 50 uds,Siegfried, caja ,50,3088,Cop,S303,Laboratorios Vital,Montería,253,5,4,no,2027-09-25,0.0,
+P032,Antiinflamatorio jarabe 120 ml (30 uds),MEDICAMENTO, ANTIINFLAMATORIO ,250 mg; jarabe 120 ml; 30 uds,Genfar,UNIDAD,30,1212,  cop ,S481,BioSalud Global,Sincelejo,182,20,10,Y,,0.0,
+P033,Antiinflamatorio jarabe 120 ml (30 uds),Medicamento,Antiinflamatorio,850 mg; jarabe 120 ml; 30 uds,La Santé,CAJA,30,3.357,cop,S595,TecnoSalud,Cali,417,1,7,,2027-08-10,0.0,
+P034,Cardio 500 mg (100 cápsulas),MEDICAMENTO,cardio,500 mg; cápsulas; 100 uds,Genérico, caja ,100,4117,COP,S533,Salud Total S.A.,Barranquilla,92,20,10,N,2026-07-26,0.0,
+P035,Antibiótico ampollas 1g (30 uds),medicamento,antibiótico,850 mg; ampollas 1g; 30 uds,Siegfried, CAJA ,30,1837, COP ,S154,Sanus Pharma,Tunja,651,20,2,si,2026-09-25,0.05,
+P036,Antidiabético jarabe 120 ml (10 uds),MEDICAMENTO,ANTIDIABÉTICO,250 mg; jarabe 120 ml; 10 uds,Tecnoquímicas,pack,10,4533,cop,S415,PharmaGlobal,Popayán,255,20,7,N,2027-05-04,0.0,
+P037,Antibiótico 850 mg (10 tabletas),MEDICAMENTO, Antibiótico ,850 mg; tabletas; 10 uds,Genérico, pack ,10,1.867, Cop ,S181,NaturalFarma,Medellín,770,20,3,Sí,,0.0,
+P038,Antidiabético ampollas 1g (30 uds),MEDICAMENTO,antidiabético,500 mg; ampollas 1g; 30 uds,Siegfried,UNIDAD,30,4914,COP ,S369,BioGen Farma,Tunja,518,5,6,N,2026-08-15,0.05,
+P039,Antidiabético jarabe 120 ml (100 uds),Medicamento,Antidiabético,250 mg; jarabe 120 ml; 100 uds,Genérico, pack ,100,3843,COP,S468,Medicamentos del Norte,Manizales,782,1,8,no,2026-03-31,0.05,
+P040,Antidiabético 500 mg (30 tabletas),Medicamento, Antidiabético ,500 mg; tabletas; 30 uds,Tecnoquímicas, unidad ,30,2661,COP,S102,Laboratorios Vida Plena,Popayán,363,10,2,,2026-09-27,0.05,
+P041,Cardio ampollas 1g (50 uds), medicamento , CARDIO ,500 mg; ampollas 1g; 50 uds,Genfar, caja ,50,1259, cop,S761,FarmaExpress,Popayán,454,20,4,si,,0.0,
+P042,Antihistamínico 850 mg (50 cápsulas),medicamento,Antihistamínico,850 mg; cápsulas; 50 uds,Genfar,pack,50,3259,COP ,S106,TecnoSalud,Neiva,447,20,2,False,2026-05-28,0.05,
+P043,Antiinflamatorio 500 mg (10 cápsulas), Medicamento ,ANTIINFLAMATORIO,500 mg; cápsulas; 10 uds,La Santé,pack,10,924, cop ,S263,QuimicaMed Ltda.,Manizales,196,20,6,no,2027-11-17,0.05,
+P044,Antibiótico 250 mg (10 tabletas),MEDICAMENTO,Antibiótico,250 mg; tabletas; 10 uds,La Santé,pack,10,2125,cop,S131,Farmacéutica Andina S.A.,Medellín,141,1,2,Sí,2027-10-07,0.05,
+P045,Cardio jarabe 120 ml (100 uds),Medicamento,Cardio,250 mg; jarabe 120 ml; 100 uds,Genfar,caja,100,1.886,cop,S444,Sanus Pharma,Pasto,267,1,6,Y,,0.0,
+P046,Antihistamínico 250 mg (10 cápsulas),Medicamento,antihistamínico,250 mg; cápsulas; 10 uds,La Santé, pack ,10,3152,COP,S395,QuimicaMed Ltda.,Medellín,4,10,8,No,2026-08-17,0.05,
+P047,Antihistamínico 1000 mg (50 tabletas),Medicamento,Antihistamínico,1000 mg; tabletas; 50 uds,Siegfried,pack,50,1579,cop ,S532,BioSalud Global,Bogotá,380,5,5,Y,2027-08-22,0.0,
+P048,Antihistamínico jarabe 120 ml (30 uds),Medicamento,Antihistamínico,1000 mg; jarabe 120 ml; 30 uds,Tecnoquímicas,pack,30,4394,cop,S229,PharmaSolutions,Manizales,473,5,9,no,2028-01-31,0.0,
+P049,Analgésico 850 mg (30 cápsulas),Medicamento,analgésico,850 mg; cápsulas; 30 uds,,caja,30,3274,COP ,S211,QuimicaMed Ltda.,Barranquilla,287,5,7,False,2027-03-25,0.05,
+P050,Gastro 400 mg (30 cápsulas),Medicamento, Gastro ,400 mg; cápsulas; 30 uds,Genérico,caja,30,1817, Cop ,S817,Clinimed Equipos,Barranquilla,429,5,7,si,2027-04-19,0.05,
+P051,Antidiabético 400 mg (30 cápsulas),medicamento,Antidiabético,400 mg; cápsulas; 30 uds,La Santé,caja,30,3.652, cop,S309,TecnoSalud,Armenia,524,1,6,,2027-05-23,0.0,
+P052,Antihistamínico jarabe 120 ml (10 uds),medicamento,Antihistamínico,500 mg; jarabe 120 ml; 10 uds,MK,unidad,10,3286, cop,S573,Distribuciones FarmaSalud,Bucaramanga,168,5,2,no,2027-09-08,0.0,
+P053,Analgésico ampollas 1g (50 uds),MEDICAMENTO,ANALGÉSICO,500 mg; ampollas 1g; 50 uds,Tecnoquímicas,caja,50,2322,Cop,S770,PharmaSolutions,Ibagué,328,20,8,True,2026-05-08,0.05,
+P054,Antibiótico jarabe 120 ml (10 uds),Medicamento,antibiótico,500 mg; jarabe 120 ml; 10 uds,La Santé,caja,10,1969,cop,S903,VidaFarma,Cartagena,213,20,9,si,2028-01-15,0.0,
+P055,Analgésico ampollas 1g (100 uds),Medicamento, Analgésico ,400 mg; ampollas 1g; 100 uds,La Santé, pack ,100,1278,cop,S352,InnovaPharma,Armenia,168,1,3,N,2027-09-09,0.05,
+P056,Antiinflamatorio ampollas 1g (100 uds),Medicamento,ANTIINFLAMATORIO,250 mg; ampollas 1g; 100 uds,,pack,100,1.983,COP ,S446,Medicamentos del Norte,Barranquilla,674,10,6,False,,0.0,
+P057,Gastro jarabe 120 ml (30 uds),Medicamento,GASTRO,250 mg; jarabe 120 ml; 30 uds,Siegfried,unidad,30,3251, COP ,S840,Distribuciones FarmaSalud,Valledupar,415,1,7,Y,2026-03-29,0.0,
+P058,Antibiótico 850 mg (10 cápsulas),Medicamento, Antibiótico ,850 mg; cápsulas; 10 uds,Genérico, unidad ,10,2285,COP ,S113,Clinimed Equipos,Villavicencio,142,10,9,Y,,0.0,
+P059,Gastro 250 mg (100 tabletas),Medicamento,GASTRO,250 mg; tabletas; 100 uds,La Santé,pack,100,2072,COP ,S184,FarmaPlus Distribuciones,Armenia,217,5,1,True,2028-01-11,0.0,
+P060,Antihistamínico 400 mg (50 tabletas),Medicamento,Antihistamínico,400 mg; tabletas; 50 uds,Genérico,unidad,50,4880, COP ,S111,Laboratorios Vida Plena,Medellín,15,1,7,Y,2027-10-17,0.0,
+P061,Tiras reactivas glucosa (paq x50),Insumo,DIAGNÓSTICO,Pack 24; ver detalle,, caja ,24,38671, cop,S162,Laboratorios Vital,Tunja,680,1,3,Y,2026-10-20,0.05,
+P062,Agujas 23G (caja x100),insumo,Protección,Pack 50; ver detalle,Siegfried,pack,50,26946, cop,S647,VidaFarma,Cali,1105,20,7,no,,0.19,
+P063,Solución salina 0.9% 500 ml (caja x24),Insumo, descartable ,Pack 24; ver detalle,, pack ,24,46984, Cop ,S618,InnovaPharma,Popayán,413,5,4,no,2028-01-28,0.05,
+P064,Guantes nitrilo (caja x100),Insumo, laboratorio ,Pack 10; ver detalle,Genérico,unidad,10,27385,COP,S991,QuimicaMed Ltda.,Popayán,995,5,5,Y,2027-05-13,0.19,
+P065,Gasas estériles (caja x100),insumo,Descartable,Pack 10; ver detalle,MK,unidad,10,14895, cop,S618,TechHealth SAS,Neiva,374,20,3,N,,0.19,
+P066,Jeringas 5 ml (caja x100),insumo, DESCARTABLE ,Pack 24; ver detalle,Siegfried, pack ,24,29819,cop,S705,BioGen Farma,Montería,215,20,6,N,2026-06-17,0.05,
+P067,Agujas 23G (caja x100),INSUMO,PROTECCIÓN,Pack 10; ver detalle,3M,unidad,10,15356, COP  ,S447,Laboratorios del Sur,Manizales,478,20,2,N,2026-09-24,0.19,
+P068,Jeringas 5 ml (caja x100),Insumo,DIAGNÓSTICO,Pack 100; ver detalle,Genérico,UNIDAD,100,38896,COP,S746,Laboratorios Vida Plena,Bucaramanga,1146,20,5,No,2026-09-04,0.05,
+P069,Tapabocas quirúrgicos (caja x50), Insumo ,laboratorio,Pack 12; ver detalle,Cardinal Health,caja,12,18184, cop,S545,VidaFarma,Medellín,837,5,5,si,2026-08-13,0.19,
+P070,Alcohol glicerinado 500 ml (caja x12), Insumo , Laboratorio ,Pack 10; ver detalle,Tecnoquímicas, caja ,10,9.657, cop,S930,NaturalFarma,Villavicencio,686,10,8,No,2027-06-13,0.0,
+P071,Tapabocas quirúrgicos (caja x50),INSUMO,descartable,Pack 10; ver detalle,Tecnoquímicas, pack ,10,30035, cop  ,S993,MediCorp Internacional,Barranquilla,1013,20,9,Sí,2027-08-14,0.0,
+P072,Tiras reactivas glucosa (paq x50), INSUMO , Laboratorio ,Pack 10; ver detalle,Cardinal Health, caja ,10,24621,COP,S146,Salud Total S.A.,Santa Marta,252,20,8,,,0.0,
+P073,Batas desechables (paq x50),Insumo,Diagnóstico,Pack 24; ver detalle,Genfar,caja,24,34928, cop ,S346,Distribuciones FarmaSalud,Manizales,892,10,7,,2027-07-24,0.0,
+P074,Tiras reactivas glucosa (paq x50),Insumo,diagnóstico,Pack 100; ver detalle,Genfar,caja,100,11.638,  cop ,S743,Laboratorios Vital,Valledupar,73,1,5,No,2027-04-30,0.0,
+P075,Batas desechables (paq x50),Insumo,Descartable,Pack 24; ver detalle,Siegfried,caja,24,28241,  cop ,S853,PharmaSolutions,Cali,1118,10,8,no,2026-09-04,0.19,
+P076,Agujas 23G (caja x100),Insumo,Protección,Pack 24; ver detalle,Tecnoquímicas,caja,24,30230, COP  ,S402,QuimicaMed Ltda.,Medellín,44,5,9,No,2027-02-01,0.05,
+P077,Alcohol glicerinado 500 ml (caja x12),Insumo,Solución,Pack 12; ver detalle,Cardinal Health,caja,12,15229,COP ,S991,PharmaGlobal,Barranquilla,8,20,9,No,2027-09-18,0.0,
+P078,Guantes nitrilo (caja x100),insumo, protección ,Pack 24; ver detalle,3M,pack,24,33947,cop,S546,Medicamentos del Norte,Popayán,772,5,2,N,2027-10-25,0.0,
+P079,Batas desechables (paq x50),Insumo,Laboratorio,Pack 24; ver detalle,,pack,24,34527, COP ,S110,Laboratorios del Sur,Cali,1075,5,2,True,2027-03-27,0.19,
+P080,Tapabocas quirúrgicos (caja x50), insumo ,Protección,Pack 24; ver detalle,MK, pack ,24,29357,COP,S940,Sanus Pharma,Sincelejo,861,5,9,Y,,0.0,
+P081,Guantes nitrilo (caja x100), INSUMO , Laboratorio ,Pack 10; ver detalle,La Santé,UNIDAD,10,35054, cop,S279,QuimicaMed Ltda.,Armenia,1133,10,9,,,0.19,
+P082,Tapabocas quirúrgicos (caja x50),INSUMO,descartable,Pack 24; ver detalle,Siegfried,unidad,24,24614,cop,S201,Clinimed Equipos,Popayán,129,10,4,False,2026-03-02,0.0,
+P083,Alcohol glicerinado 500 ml (caja x12), INSUMO , DIAGNÓSTICO ,Pack 12; ver detalle,,unidad,12,48488,COP ,S499,TechHealth SAS,Popayán,453,20,5,True,,0.05,
+P084,Jeringas 5 ml (caja x100),insumo,descartable,Pack 50; ver detalle,, unidad ,50,32019,COP ,S452,MediCorp Internacional,Pereira,892,1,5,Sí,2026-07-19,0.0,
+P085,Solución salina 0.9% 500 ml (caja x24),Insumo,Laboratorio,Pack 12; ver detalle,La Santé,caja,12,40192,cop,S710,Laboratorios Vital,Montería,753,5,7,,2026-06-15,0.19,
+P086,Solución salina 0.9% 500 ml (caja x24),Insumo,Protección,Pack 24; ver detalle,MK, PACK ,24,13461,Cop,S167,QuimicaMed Ltda.,Ibagué,180,5,5,si,,0.05,
+P087,Guantes nitrilo (caja x100),INSUMO,DIAGNÓSTICO,Pack 10; ver detalle,3M,CAJA,10,25280,COP ,S398,Salud Total S.A.,Barranquilla,554,5,1,True,2026-07-25,0.05,
+P088,Tapabocas quirúrgicos (caja x50),Insumo,Laboratorio,Pack 100; ver detalle,Genfar,unidad,100,16331,Cop,S812,FarmaExpress,Medellín,500,1,1,N,2027-01-29,0.19,
+P089,Batas desechables (paq x50),INSUMO, DIAGNÓSTICO ,Pack 50; ver detalle,Genfar,unidad,50,22498, cop,S144,QuimicaMed Ltda.,Valledupar,534,5,9,si,,0.19,
+P090,Batas desechables (paq x50),Insumo, Descartable ,Pack 24; ver detalle,3M,pack,24,17722, COP ,S824,Medicamentos del Norte,Cartagena,1153,5,6,No,2026-08-02,0.19,
+P091,Tiras reactivas glucosa (paq x50),INSUMO,protección,Pack 24; ver detalle,MK,pack,24,19572,COP ,S272,MediCorp Internacional,Valledupar,147,1,1,False,,0.05,
+P092,Alcohol glicerinado 500 ml (caja x12),Insumo,laboratorio,Pack 50; ver detalle,Tecnoquímicas, unidad ,50,14121,COP,S403,Medicamentos del Norte,Villavicencio,380,5,2,Y,,0.05,
+P093,Guantes nitrilo (caja x100),Insumo, DIAGNÓSTICO ,Pack 100; ver detalle,Tecnoquímicas,caja,100,41399, cop ,S741,BioGen Farma,Cali,290,5,3,si,2027-03-28,0.0,
+P094,Tapabocas quirúrgicos (caja x50),Insumo,diagnóstico,Pack 12; ver detalle,MK,pack,12,37.750,cop,S402,Distribuciones FarmaSalud,Bogotá,907,10,10,no,2027-08-19,0.05,
+P095,Gasas estériles (caja x100),Insumo,LABORATORIO,Pack 24; ver detalle,Genérico,CAJA,24,40505,cop,S748,NaturalFarma,Bogotá,386,5,8,No,2027-09-25,0.05,
+P096,Solución salina 0.9% 500 ml (caja x24),Insumo,descartable,Pack 50; ver detalle,Cardinal Health,pack,50,25485,cop,S654,PharmaSolutions,Popayán,231,1,7,No,,0.0,
+P097,Tiras reactivas glucosa (paq x50), INSUMO , laboratorio ,Pack 50; ver detalle,MK,unidad,50,17965, cop,S148,PharmaSolutions,Villavicencio,85,1,10,no,2026-06-13,0.19,
+P098,Alcohol glicerinado 500 ml (caja x12),INSUMO, Descartable ,Pack 50; ver detalle,MK,caja,50,24682, cop,S936,Laboratorios Vida Plena,Tunja,723,1,6,,2027-10-20,0.0,
+P099,Batas desechables (paq x50),INSUMO,Solución,Pack 100; ver detalle,La Santé,caja,100,33957, cop,S554,Laboratorios Vital,Bogotá,50,10,3,False,2026-03-14,0.0,
+P100,Solución salina 0.9% 500 ml (caja x24),insumo,Laboratorio,Pack 12; ver detalle,La Santé,unidad,12,17580,COP,S844,VidaFarma,Montería,678,20,7,N,2027-01-19,0.19,
+P101,Lámpara quirúrgica,Equipo Clínico, terapia ,Ver ficha técnica,Philips,unidad,1,922297,cop,S892,QuimicaMed Ltda.,Pasto,73,3,6,,,0.19,24.0
+P102,Balanzas pediátricas,equipo clínico,Diagnóstico,Ver ficha técnica,Nipro,unidad,1,5.960.765,cop,S430,TechHealth SAS,Armenia,64,2,10,,,0.19,12.0
+P103,Bomba de infusión,Equipo Clínico,terapia,Ver ficha técnica,3M,unidad,1,1583134, cop,S698,BioSalud Global,Cúcuta,38,3,14,,,0.19,36.0
+P104,Balanzas pediátricas, equipo clínico ,diagnóstico,Ver ficha técnica,OMRON, unidad ,1,4.012.705, COP  ,S717,QuimicaMed Ltda.,Ibagué,64,3,6,,,0.19,12.0
+P105,Nebulizador compresor, EQUIPO CLÍNICO ,Terapia,Ver ficha técnica,OMRON,unidad,1,3910567,COP,S597,Clinimed Equipos,Neiva,78,3,13,,,0.19,12.0
+P106,Nebulizador compresor,equipo clínico,Terapia,Ver ficha técnica,OMRON,unidad,1,7314809,Cop,S195,Salud Total S.A.,Bogotá,19,1,7,,,0.19,
+P107,Balanzas pediátricas, Equipo Clínico ,DIAGNÓSTICO,Ver ficha técnica,,unidad,1,880718, COP ,S891,Clinimed Equipos,Valledupar,58,3,11,,,0.19,24.0
+P108,Monitor signos vitales,Equipo Clínico,Monitor,Ver ficha técnica,Philips,unidad,1,2.400.551, COP,S668,QuimicaMed Ltda.,Cúcuta,33,3,14,,,0.19,12.0
+P109,Autoclave 23L,EQUIPO CLÍNICO,Esterilización,Ver ficha técnica,,UNIDAD,1,3908322,cop,S775,FarmaPlus Distribuciones,Bogotá,8,3,15,,,0.19,24.0
+P110,Autoclave 23L,Equipo Clínico,esterilización,Ver ficha técnica,B.Braun,unidad,1,5357333,cop ,S683,QuimicaMed Ltda.,Cúcuta,61,2,7,,,0.19,24.0
+P111,Nebulizador compresor,equipo clínico,terapia,Ver ficha técnica,OMRON,UNIDAD,1,7716477,cop,S801,MediCorp Internacional,Bogotá,14,1,3,,,0.19,12.0
+P112,Monitor signos vitales,equipo clínico,monitor,Ver ficha técnica,Contec, unidad ,1,3728561,COP,S238,Laboratorios Vida Plena,Sincelejo,76,1,16,,,0.19,6.0
+P113,Incubadora de laboratorio,equipo clínico, laboratorio ,Ver ficha técnica,Mindray,unidad,1,9240779,cop ,S457,BioSalud Global,Bucaramanga,28,3,5,,,0.19,24.0
+P114,Bomba de infusión,Equipo Clínico, TERAPIA ,Ver ficha técnica,3M,unidad,1,11931111,Cop,S532,Distribuciones FarmaSalud,Manizales,69,2,15,,,0.19,12.0
+P115,Electrocardiógrafo 12 derivaciones,Equipo Clínico,Diagnóstico,Ver ficha técnica,Mindray,unidad,1,1806483,COP,S515,Laboratorios Vida Plena,Valledupar,41,3,17,,,0.19,
+P116,Nebulizador compresor,Equipo Clínico,Terapia,Ver ficha técnica,Mindray,unidad,1,6952234,COP,S775,FarmaExpress,Manizales,9,3,20,,,0.19,12.0
+P117,Electrocardiógrafo 12 derivaciones,Equipo Clínico,diagnóstico,Ver ficha técnica,Philips,UNIDAD,1,6486968, cop ,S941,Medicamentos del Norte,Montería,22,3,4,,,0.19,24.0
+P118,Autoclave 23L,Equipo Clínico,Esterilización,Ver ficha técnica,B.Braun,unidad,1,7836017,cop ,S589,Clinimed Equipos,Cúcuta,66,1,3,,,0.19,12.0
+P119,Bomba de infusión,Equipo Clínico,Terapia,Ver ficha técnica,3M,UNIDAD,1,4638613,COP ,S637,BioSalud Global,Armenia,11,1,7,,,0.19,36.0
+P120,Electrocardiógrafo 12 derivaciones,equipo clínico,Diagnóstico,Ver ficha técnica,Nipro, unidad ,1,10058990, cop,S972,QuimicaMed Ltda.,Popayán,47,1,9,,,0.19,24.0
+P121,Autoclave 23L, Equipo Clínico ,Esterilización,Ver ficha técnica,Nipro,unidad,1,8295730, COP ,S507,Laboratorios del Sur,Armenia,17,3,3,,,0.19,12.0
+P122,Tensiómetro digital, EQUIPO CLÍNICO , Diagnóstico ,Ver ficha técnica,Contec,unidad,1,9819291,cop,S594,Sanus Pharma,Medellín,70,3,16,,,0.19,
+P123,Aspirador quirúrgico,Equipo Clínico,TERAPIA,Ver ficha técnica,B.Braun,unidad,1,9672993,COP ,S152,TechHealth SAS,Ibagué,38,1,15,,,0.19,36.0
+P124,Balanzas pediátricas,Equipo Clínico,Diagnóstico,Ver ficha técnica,OMRON, unidad ,1,5.622.518, COP ,S678,PharmaGlobal,Manizales,4,2,10,,,0.19,36.0
+P125,Tensiómetro digital,EQUIPO CLÍNICO,diagnóstico,Ver ficha técnica,,unidad,1,3.372.677, cop,S610,Salud Total S.A.,Pereira,37,1,20,,,0.19,12.0
+P126,Oxímetro de pulso,Equipo Clínico,DIAGNÓSTICO,Ver ficha técnica,OMRON,UNIDAD,1,2.587.977,COP ,S876,MediCorp Internacional,Pereira,74,2,20,,,0.19,12.0
+P127,Balanzas pediátricas,equipo clínico,diagnóstico,Ver ficha técnica,Mindray,UNIDAD,1,3674507,cop,S441,PharmaGlobal,Neiva,14,1,14,,,0.19,6.0
+P128,Bomba de infusión,Equipo Clínico,TERAPIA,Ver ficha técnica,Mindray, UNIDAD ,1,3727671, Cop ,S692,PharmaSolutions,Ibagué,4,3,6,,,0.19,6.0
+P129,Incubadora de laboratorio,equipo clínico,LABORATORIO,Ver ficha técnica,, unidad ,1,1955053,COP,S709,Salud Total S.A.,Neiva,59,1,4,,,0.19,6.0
+P130,Aspirador quirúrgico,Equipo Clínico,terapia,Ver ficha técnica,,unidad,1,5439930,COP,S344,FarmaPlus Distribuciones,Barranquilla,19,2,11,,,0.19,
+P055,Analgésico ampollas 1g (100 uds),Medicamento, Analgésico ,400 mg; ampollas 1g; 100 uds,La Santé, pack ,100,1278,cop,S352,InnovaPharma,Armenia,168,1,3,N,2027-09-09,0.05,
+P066,Jeringas 5 ml (caja x100),insumo, DESCARTABLE ,Pack 24; ver detalle,Siegfried, pack ,24,29819,cop,S705,BioGen Farma,Montería,215,20,6,N,2026-06-17,0.05,
+P053,Analgésico ampollas 1g (50 uds),MEDICAMENTO,ANALGÉSICO,500 mg; ampollas 1g; 50 uds,Tecnoquímicas,caja,50,2322,Cop,S770,PharmaSolutions,Ibagué,328,20,8,True,2026-05-08,0.05,
+P059,Gastro 250 mg (100 tabletas),Medicamento,GASTRO,250 mg; tabletas; 100 uds,La Santé,pack,100,2072,COP ,S184,FarmaPlus Distribuciones,Armenia,217,5,1,True,2028-01-11,0.0,
+P120,Electrocardiógrafo 12 derivaciones,equipo clínico,Diagnóstico,Ver ficha técnica,Nipro, unidad ,1,10058990, cop,S972,QuimicaMed Ltda.,Popayán,47,1,9,,,0.19,24.0
